@@ -36,13 +36,13 @@ Apache-2.0 license
 
 ## NuGet Packages
 
-- Downloader (7.0.1)
-- Microsoft.Extensions.Caching.Memory (11.0.0)
-- Microsoft.Extensions.Http (11.0.0)
+- Downloader (7.1.0)
+- Microsoft.Extensions.Caching.Memory (11.0.1)
+- Microsoft.Extensions.Http (11.0.1)
 - Microsoft.Security.Extensions (1.4.0)
 - Microsoft.Xaml.Behaviors.Wpf (1.1.161)
 - Prism.DryIoc (9.0.537)
 - Prism.Wpf (9.0.537)
-- System.IO.Hashing (11.0.0)
-- System.Management (11.0.0)
-- System.ServiceProcess.ServiceController (11.0.0)
+- System.IO.Hashing (11.0.1)
+- System.Management (11.0.1)
+- System.ServiceProcess.ServiceController (11.0.1)
